@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T11:12:51.865432+00:00",
+  "updated": "2026-11-28T19:24:34.092629+00:00",
   "events": [
     {
       "id": "seed-3",
@@ -769,6 +769,14 @@
   ],
   "videos": [
     {
+      "title": "$32,000 CSI4* 1.50m Classic | November 28th | ESP Holiday &amp; Horses",
+      "url": "https://www.youtube.com/watch?v=R8B65yJmOYI",
+      "thumbnail": "https://i.ytimg.com/vi/R8B65yJmOYI/hqdefault.jpg",
+      "channel": "Wellington International",
+      "published": "2026-11-28",
+      "source": "YouTube"
+    },
+    {
       "title": "$117,000 BrainJava Holiday &amp; Horses CSI4* Qualifier | November 27th | Holiday &amp; Horses",
       "url": "https://www.youtube.com/watch?v=FzrzFiSWa2o",
       "thumbnail": "https://i.ytimg.com/vi/FzrzFiSWa2o/hqdefault.jpg",
@@ -950,14 +958,6 @@
       "thumbnail": "https://i.ytimg.com/vi/l2dxSnUn9JQ/hqdefault.jpg",
       "channel": "Wellington International",
       "published": "2026-10-26",
-      "source": "YouTube"
-    },
-    {
-      "title": "ESP Fall II Grand Prix | Show Jumping | 2026 ESP Fall I",
-      "url": "https://www.youtube.com/watch?v=lNN5l8Oyhoc",
-      "thumbnail": "https://i.ytimg.com/vi/lNN5l8Oyhoc/hqdefault.jpg",
-      "channel": "Wellington International",
-      "published": "2026-10-19",
       "source": "YouTube"
     }
   ],
