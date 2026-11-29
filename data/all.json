@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T11:17:58.696153+00:00",
+  "updated": "2026-11-29T19:46:08.350251+00:00",
   "events": [
     {
       "id": "seed-3",
@@ -769,6 +769,14 @@
   ],
   "videos": [
     {
+      "title": "$200,000 Arthramid by Contura Vet Holiday &amp; Horses CSI4* Grand Prix",
+      "url": "https://www.youtube.com/watch?v=PvocUMwg04Y",
+      "thumbnail": "https://i.ytimg.com/vi/PvocUMwg04Y/hqdefault.jpg",
+      "channel": "Wellington International",
+      "published": "2026-11-29",
+      "source": "YouTube"
+    },
+    {
       "title": "$32,000 CSI4* 1.50m Classic | November 28th | ESP Holiday &amp; Horses",
       "url": "https://www.youtube.com/watch?v=R8B65yJmOYI",
       "thumbnail": "https://i.ytimg.com/vi/R8B65yJmOYI/hqdefault.jpg",
@@ -950,14 +958,6 @@
       "thumbnail": "https://i.ytimg.com/vi/4UembFsTlrM/hqdefault.jpg",
       "channel": "Wellington International",
       "published": "2026-11-02",
-      "source": "YouTube"
-    },
-    {
-      "title": "$24,999 Perfect Products Grand Prix | ESP Fall III",
-      "url": "https://www.youtube.com/watch?v=l2dxSnUn9JQ",
-      "thumbnail": "https://i.ytimg.com/vi/l2dxSnUn9JQ/hqdefault.jpg",
-      "channel": "Wellington International",
-      "published": "2026-10-26",
       "source": "YouTube"
     }
   ],
