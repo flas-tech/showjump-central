@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:20:49.092840+00:00",
+  "updated": "2026-12-02T00:49:23.264113+00:00",
   "events": [
     {
       "id": "seed-3",
@@ -943,22 +943,6 @@
       "channel": "Wellington International",
       "published": "2026-11-13",
       "source": "YouTube"
-    },
-    {
-      "title": "$20,000 Palm Beach Equine Clinic Grand Prix | ESP November",
-      "url": "https://www.youtube.com/watch?v=vbzcnXcVVxU",
-      "thumbnail": "https://i.ytimg.com/vi/vbzcnXcVVxU/hqdefault.jpg",
-      "channel": "Wellington International",
-      "published": "2026-11-08",
-      "source": "YouTube"
-    },
-    {
-      "title": "$24,999 ProElite Grand Prix | ESP Fall Finale",
-      "url": "https://www.youtube.com/watch?v=4UembFsTlrM",
-      "thumbnail": "https://i.ytimg.com/vi/4UembFsTlrM/hqdefault.jpg",
-      "channel": "Wellington International",
-      "published": "2026-11-02",
-      "source": "YouTube"
     }
   ],
   "sources": [
@@ -1004,6 +988,6 @@
     "results": 7,
     "rankings": 20,
     "riders": 20,
-    "videos": 24
+    "videos": 22
   }
 }
