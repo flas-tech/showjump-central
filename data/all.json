@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T03:46:27.513312+00:00",
+  "updated": "2026-12-04T14:09:32.688652+00:00",
   "events": [
     {
       "id": "seed-3",
@@ -769,6 +769,14 @@
   ],
   "videos": [
     {
+      "title": "MUST WATCH MOMENT \ud83d\udd25\ud83d\udc4f\ud83c\udffc Yuri Mansur &amp; QH Alfons Santo Antonio: LGCT Super Grand Prix of Verona \ud83c\udfc6\ud83c\uddee\ud83c\uddf9",
+      "url": "https://www.youtube.com/watch?v=pfoT8a5KDhQ",
+      "thumbnail": "https://i.ytimg.com/vi/pfoT8a5KDhQ/hqdefault.jpg",
+      "channel": "Global Champions Tour",
+      "published": "2026-12-04",
+      "source": "YouTube"
+    },
+    {
       "title": "$200,000 Arthramid by Contura Vet Holiday &amp; Horses CSI4* Grand Prix",
       "url": "https://www.youtube.com/watch?v=PvocUMwg04Y",
       "thumbnail": "https://i.ytimg.com/vi/PvocUMwg04Y/hqdefault.jpg",
@@ -905,14 +913,6 @@
       "source": "YouTube"
     },
     {
-      "title": "All Full Run from CSI5* 1.50m Against the clock No Jump off - presented by Croceri Farm, Verona \ud83c\uddee\ud83c\uddf9",
-      "url": "https://www.youtube.com/watch?v=FuZFvi8FRCI",
-      "thumbnail": "https://i.ytimg.com/vi/FuZFvi8FRCI/hqdefault.jpg",
-      "channel": "Global Champions Tour",
-      "published": "2026-11-21",
-      "source": "YouTube"
-    },
-    {
       "title": "$24,999 Wingrove Academy Grand Prix | November 15th | ESP Pre-Charity",
       "url": "https://www.youtube.com/watch?v=v7VKoucSXKM",
       "thumbnail": "https://i.ytimg.com/vi/v7VKoucSXKM/hqdefault.jpg",
@@ -942,6 +942,14 @@
       "thumbnail": "https://i.ytimg.com/vi/UNXh_80Oh6o/hqdefault.jpg",
       "channel": "Wellington International",
       "published": "2026-11-13",
+      "source": "YouTube"
+    },
+    {
+      "title": "$20,000 Palm Beach Equine Clinic Grand Prix | ESP November",
+      "url": "https://www.youtube.com/watch?v=vbzcnXcVVxU",
+      "thumbnail": "https://i.ytimg.com/vi/vbzcnXcVVxU/hqdefault.jpg",
+      "channel": "Wellington International",
+      "published": "2026-11-08",
       "source": "YouTube"
     }
   ],
@@ -988,6 +996,6 @@
     "results": 7,
     "rankings": 20,
     "riders": 20,
-    "videos": 22
+    "videos": 23
   }
 }
