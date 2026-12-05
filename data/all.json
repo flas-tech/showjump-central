@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:29:27.626524+00:00",
+  "updated": "2026-12-05T14:58:50.440175+00:00",
   "events": [
     {
       "id": "seed-3",
@@ -769,6 +769,14 @@
   ],
   "videos": [
     {
+      "title": "$5,000 1.35m Open Stake | December 5th | ESP Year End Awards Show",
+      "url": "https://www.youtube.com/watch?v=dnv8EZ_P238",
+      "thumbnail": "https://i.ytimg.com/vi/dnv8EZ_P238/hqdefault.jpg",
+      "channel": "Wellington International",
+      "published": "2026-12-05",
+      "source": "YouTube"
+    },
+    {
       "title": "MUST WATCH MOMENT \ud83d\udd25\ud83d\udc4f\ud83c\udffc Yuri Mansur &amp; QH Alfons Santo Antonio: LGCT Super Grand Prix of Verona \ud83c\udfc6\ud83c\uddee\ud83c\uddf9",
       "url": "https://www.youtube.com/watch?v=pfoT8a5KDhQ",
       "thumbnail": "https://i.ytimg.com/vi/pfoT8a5KDhQ/hqdefault.jpg",
@@ -942,14 +950,6 @@
       "thumbnail": "https://i.ytimg.com/vi/UNXh_80Oh6o/hqdefault.jpg",
       "channel": "Wellington International",
       "published": "2026-11-13",
-      "source": "YouTube"
-    },
-    {
-      "title": "$20,000 Palm Beach Equine Clinic Grand Prix | ESP November",
-      "url": "https://www.youtube.com/watch?v=vbzcnXcVVxU",
-      "thumbnail": "https://i.ytimg.com/vi/vbzcnXcVVxU/hqdefault.jpg",
-      "channel": "Wellington International",
-      "published": "2026-11-08",
       "source": "YouTube"
     }
   ],
