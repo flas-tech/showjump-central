@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T06:56:51.866483+00:00",
+  "updated": "2026-12-08T21:02:58.600820+00:00",
   "events": [
     {
       "id": "seed-3",
@@ -913,14 +913,6 @@
       "source": "YouTube"
     },
     {
-      "title": "WINNER ROUND LGCT 1st Individual competition presented by Bellavista  VERONA 2026",
-      "url": "https://www.youtube.com/watch?v=l_uv_xPrJHc",
-      "thumbnail": "https://i.ytimg.com/vi/l_uv_xPrJHc/hqdefault.jpg",
-      "channel": "Global Champions Tour",
-      "published": "2026-11-21",
-      "source": "YouTube"
-    },
-    {
       "title": "$24,999 Wingrove Academy Grand Prix | November 15th | ESP Pre-Charity",
       "url": "https://www.youtube.com/watch?v=v7VKoucSXKM",
       "thumbnail": "https://i.ytimg.com/vi/v7VKoucSXKM/hqdefault.jpg",
@@ -996,6 +988,6 @@
     "results": 7,
     "rankings": 20,
     "riders": 20,
-    "videos": 23
+    "videos": 22
   }
 }
