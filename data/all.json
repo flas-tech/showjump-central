@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:35:56.647658+00:00",
+  "updated": "2026-12-20T20:57:28.239135+00:00",
   "events": [
     {
       "id": "seed-3",
@@ -769,6 +769,14 @@
   ],
   "videos": [
     {
+      "title": "$5,000 1.35m Open Stake | December 20th | ESP Holiday III Show",
+      "url": "https://www.youtube.com/watch?v=ckRG88QwjzI",
+      "thumbnail": "https://i.ytimg.com/vi/ckRG88QwjzI/hqdefault.jpg",
+      "channel": "Wellington International",
+      "published": "2026-12-20",
+      "source": "YouTube"
+    },
+    {
       "title": "$2,655 1.40m Junior/Amateur Jumper Classic | December 20th | ESP Holiday III Show",
       "url": "https://www.youtube.com/watch?v=VLmELU-m3bc",
       "thumbnail": "https://i.ytimg.com/vi/VLmELU-m3bc/hqdefault.jpg",
@@ -1004,6 +1012,6 @@
     "results": 7,
     "rankings": 20,
     "riders": 20,
-    "videos": 24
+    "videos": 25
   }
 }
