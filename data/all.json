@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:34:46.841814+00:00",
+  "updated": "2026-12-23T00:55:20.089762+00:00",
   "events": [
     {
       "id": "seed-3",
@@ -769,6 +769,14 @@
   ],
   "videos": [
     {
+      "title": "Secure your 2027 tickets NOW for LGCT St. Tropez \ud83d\udd25\ud83e\udef1\ud83c\udffb\u200d\ud83e\udef2\ud83c\udffc\ud83d\udc40",
+      "url": "https://www.youtube.com/watch?v=XQA3uOi3Uq0",
+      "thumbnail": "https://i.ytimg.com/vi/XQA3uOi3Uq0/hqdefault.jpg",
+      "channel": "Global Champions Tour",
+      "published": "2026-12-23",
+      "source": "YouTube"
+    },
+    {
       "title": "$5,000 1.35m Open Stake | December 20th | ESP Holiday III Show",
       "url": "https://www.youtube.com/watch?v=ckRG88QwjzI",
       "thumbnail": "https://i.ytimg.com/vi/ckRG88QwjzI/hqdefault.jpg",
@@ -951,22 +959,6 @@
       "channel": "Global Champions Tour",
       "published": "2026-11-21",
       "source": "YouTube"
-    },
-    {
-      "title": "WINNER INTERVIEW LGCT 1st Individual competition presented by Bellavista VERONA 2026 \ud83c\uddee\ud83c\uddf9\ud83c\udfc6",
-      "url": "https://www.youtube.com/watch?v=bTOdzxgP6mE",
-      "thumbnail": "https://i.ytimg.com/vi/bTOdzxgP6mE/hqdefault.jpg",
-      "channel": "Global Champions Tour",
-      "published": "2026-11-21",
-      "source": "YouTube"
-    },
-    {
-      "title": "WINNER INTERVIEW LGCT 1st Individual competition presented by Bellavista VERONA 2026 \ud83c\uddee\ud83c\uddf9\ud83c\udfc6",
-      "url": "https://www.youtube.com/watch?v=DgU5yviZdcI",
-      "thumbnail": "https://i.ytimg.com/vi/DgU5yviZdcI/hqdefault.jpg",
-      "channel": "Global Champions Tour",
-      "published": "2026-11-21",
-      "source": "YouTube"
     }
   ],
   "sources": [
@@ -1012,6 +1004,6 @@
     "results": 7,
     "rankings": 20,
     "riders": 20,
-    "videos": 25
+    "videos": 24
   }
 }
