@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T10:31:32.068632+00:00",
+  "updated": "2027-01-01T19:17:20.385553+00:00",
   "events": [
     {
       "id": "seed-3",
@@ -769,6 +769,14 @@
   ],
   "videos": [
     {
+      "title": "$10,000 1.40m Open Stake | January 1st | ESP Holiday Finale Show",
+      "url": "https://www.youtube.com/watch?v=zK5mNrPJOXU",
+      "thumbnail": "https://i.ytimg.com/vi/zK5mNrPJOXU/hqdefault.jpg",
+      "channel": "Wellington International",
+      "published": "2027-01-01",
+      "source": "YouTube"
+    },
+    {
       "title": "Secure your 2027 tickets NOW for LGCT St. Tropez \ud83d\udd25\ud83e\udef1\ud83c\udffb\u200d\ud83e\udef2\ud83c\udffc\ud83d\udc40",
       "url": "https://www.youtube.com/watch?v=XQA3uOi3Uq0",
       "thumbnail": "https://i.ytimg.com/vi/XQA3uOi3Uq0/hqdefault.jpg",
@@ -1004,6 +1012,6 @@
     "results": 7,
     "rankings": 20,
     "riders": 20,
-    "videos": 24
+    "videos": 25
   }
 }
